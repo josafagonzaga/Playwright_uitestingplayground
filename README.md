@@ -31,6 +31,8 @@ tests/
 - Clicar em botao identificado por classe composta e validar alerta.
 - Aguardar botao exibido apos atraso de carregamento.
 - Aguardar conteudo carregado por requisicao AJAX.
+- Validar secoes e links principais da pagina Resources.
+- Validar os destinos dos links principais da pagina Resources.
 
 ## Instalacao
 

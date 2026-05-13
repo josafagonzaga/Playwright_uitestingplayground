@@ -5,6 +5,7 @@ import { ClickPage } from '../pages/ClickPage';
 import { DynamicIdPage } from '../pages/DynamicIdPage';
 import { HomePage } from '../pages/HomePage';
 import { LoadDelayPage } from '../pages/LoadDelayPage';
+import { ResourcesPage } from '../pages/ResourcesPage';
 import { TextInputPage } from '../pages/TextInputPage';
 
 type PageFixtures = {
@@ -14,6 +15,7 @@ type PageFixtures = {
   dynamicIdPage: DynamicIdPage;
   homePage: HomePage;
   loadDelayPage: LoadDelayPage;
+  resourcesPage: ResourcesPage;
   textInputPage: TextInputPage;
 };
 
@@ -35,6 +37,9 @@ export const test = base.extend<PageFixtures>({
   },
   loadDelayPage: async ({ page }, use) => {
     await use(new LoadDelayPage(page));
+  },
+  resourcesPage: async ({ page }, use) => {
+    await use(new ResourcesPage(page));
   },
   textInputPage: async ({ page }, use) => {
     await use(new TextInputPage(page));
