@@ -28,6 +28,9 @@ tests/
 - Clicar no botao que ignora clique via DOM.
 - Clicar em um botao com ID dinamico sem usar o atributo `id`.
 - Alterar o nome de um botao a partir de um texto digitado no input.
+- Clicar em botao identificado por classe composta e validar alerta.
+- Aguardar botao exibido apos atraso de carregamento.
+- Aguardar conteudo carregado por requisicao AJAX.
 
 ## Instalacao
 
